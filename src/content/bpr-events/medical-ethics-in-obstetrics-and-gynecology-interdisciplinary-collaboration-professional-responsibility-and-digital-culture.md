@@ -31,6 +31,12 @@ resources:
       uk: Реєстрація на майстер-клас
       en: Register for the masterclass
     url: https://forms.gle/QpR6o14WGvscGHyy9
+  - icon: file-text
+    newTab: true
+    url: https://drive.google.com/file/d/1sMtRuM0MrV2f66P_HbYmEtiNqcdQjnLZ/view?usp=sharing
+    title:
+      uk: Програма майстер-класу
+      en: Masterclass Program
 bodyUk: >-
   ## Про майстер-клас
 
