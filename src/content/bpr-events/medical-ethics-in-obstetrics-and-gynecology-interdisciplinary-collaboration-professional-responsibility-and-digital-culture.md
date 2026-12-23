@@ -37,6 +37,12 @@ resources:
     title:
       uk: Програма майстер-класу
       en: Masterclass Program
+  - icon: clipboard-check
+    newTab: true
+    url: https://forms.gle/oJSMBoZdDsHybYok9
+    title:
+      uk: Тести
+      en: Tests
 bodyUk: >-
   ## Про майстер-клас
 
