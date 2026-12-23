@@ -18,7 +18,7 @@ excerpt:
     format, offering 8–16 CPD points depending on the participation format and
     participant's role.
 schedule:
-  - start: 2026-12-24
+  - start: 2026-12-23
 format: hybrid
 providerNumber: "2016"
 registrationDeadline: 2026-12-23
